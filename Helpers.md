@@ -1,6 +1,10 @@
 ### [`typetags`]() Helpers
 
-#### `getTag` ⚡️ 
+- [`getTag`](https://github.com/moatorres/typetags/wiki/helpers#getTag)
+- [`hasToStringMethod`](https://github.com/moatorres/typetags/wiki/helpers#hasToStringMethod)
+- [`hasDefaultTag`](https://github.com/moatorres/typetags/wiki/helpers#hasDefaultTag)
+
+### `getTag` ⚡️ 
 ##### `Any → String | Any`
 
 The `getTag` function can be used to retrieve an object's typetag. Behind the curtains, all it does is to call `Object.prototype.toString` over any value and return the result.
@@ -15,7 +19,7 @@ const tag = getTag(o)
 console.log(tag) // → '[object Object]'
 ```
 
-#### `hasToStringMethod` ⚡️
+### `hasToStringMethod` ⚡️
 ##### `Any → String | Any`
 
 The `hasToStringMehtod` helper checks if _value_ has a valid `toString` method. To be considered a valid method, `value.toString` must be `typeof === 'function'`, otherwise returns `false`.
@@ -30,7 +34,7 @@ console.log(hasToStringMethod(nop)) // → false
 console.log(hasToStringMethod(yep)) // → true
 ```
 
-#### `hasDefaultTag` ⚡️
+### `hasDefaultTag` ⚡️
 ##### `Any → String | Any`
 
 The `hasDefaultTag` helper allow us to check if _value_ has a native default tag. If the result of calling `getTag(value)` is not one of the default `TypeTags` value, returns `false`.
