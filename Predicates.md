@@ -1,4 +1,4 @@
-# [`typetags`]() Predicates
+### [`typetags`]() Predicates
 
 - [`hasDefaultTag`](https://github.com/typetags/wiki/hasDefaultTag)
 - [`hasToStringMethod`](https://github.com/typetags/wiki/hasToStringMethod)
