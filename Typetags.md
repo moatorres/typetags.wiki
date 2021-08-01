@@ -1,5 +1,7 @@
 ### [`typetags`]() Typetags
 
+The `TypeTags` object contains a list of strings, each representing an object type. Here's a list of all available tags.
+
 - **AggregateError** → `'[object Error]'`
 - **Arguments** → `'[object Arguments]'`
 - **Array** → `'[object Array]'`
