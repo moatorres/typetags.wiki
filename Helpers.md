@@ -1,8 +1,8 @@
 ### [`typetags`]() Helpers
 
-- [`getTag`](https://github.com/moatorres/typetags/wiki/helpers#getTag)
-- [`hasToStringMethod`](https://github.com/moatorres/typetags/wiki/helpers#hasToStringMethod)
-- [`hasDefaultTag`](https://github.com/moatorres/typetags/wiki/helpers#hasDefaultTag)
+- [`getTag`](https://github.com/moatorres/typetags/wiki/helpers#getTag-%EF%B8%8F)
+- [`hasToStringMethod`](https://github.com/moatorres/typetags/wiki/helpers#hasToStringMethod-%EF%B8%8F)
+- [`hasDefaultTag`](https://github.com/moatorres/typetags/wiki/helpers#hasDefaultTag-%EF%B8%8F)
 
 ### `getTag` ⚡️ 
 ##### `Any → String | Any`
