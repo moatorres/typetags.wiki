@@ -77,7 +77,7 @@
 
 ##### `isDefaultTag()` ⚡️
 
-- Checks if a string is a native default tag
+- Checks if _value_ is a native default tag
 
 ```js
 import { isDefaultTag } from 'typetags'
