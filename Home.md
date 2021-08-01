@@ -52,7 +52,7 @@ console.log(tag) // → '[object Object]'
 
 ### [`Predicates`](https://github.com/moatorres/typetags/wiki/predicates)
 
-There are two kinds of `Predicates` to help us with assertions: generics and specifics. 
+There are two kinds of predicate functions to help us with assertions: generics and specifics. 
 
 #### Generics
 
