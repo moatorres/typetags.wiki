@@ -56,14 +56,14 @@ There are two kinds of `Predicates` to help us with assertions: generics and spe
 
 #### Generics
 
-Used for overall checks. For example, to check if an object has a valid `toString` method:
+Used for overall checks. For example, to check if an object has a default typetag:
 
 ```js
-const { hasToStringMethod } = require('typetags')
+const { isDefaultTag } = require('typetags')
 
 const o = Object.create(null)
 
-hasToStringMethod(o) // → false
+isDefaultTag(o) // → false
 ```
 
 #### Specifics
