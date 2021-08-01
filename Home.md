@@ -22,9 +22,9 @@ Check the reference [here](https://github.com/moatorres/typetags/wiki/api)
 
 # Usage ⚡️
 
-### [`TypeTags`](https://github.com/moatorres/typetags/wiki/typetags)
+### [`Typetags`](https://github.com/moatorres/typetags/wiki/typetags)
 
-The `TypeTags` object contains a list of strings, each representing an object type. You could use it to check if an object's typetag matches the default tag its data type.
+The `TypeTags` object contains a list of strings, each representing an object type. You can use it to check if an object's typetag matches the default tag of its data type.
 
 ```js
 import { TypeTags } from 'typetags'
@@ -36,7 +36,7 @@ if (o.toString() === TypeTags.Object) {
 }
 ```
 
-### [`getTag`](https://github.com/moatorres/typetags/wiki/getTag)
+### [`Helper`](https://github.com/moatorres/typetags/wiki/helper)
 
 The `getTag` function can be used to retrieve an object's typetag. Behind the curtains, all it does is to call `Object.prototype.toString` over any value and return.
 
