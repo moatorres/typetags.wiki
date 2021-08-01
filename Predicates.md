@@ -1,7 +1,7 @@
 ### [`typetags`]() Predicates
 
 - [`isDefaultTag`](https://github.com/typetags/wiki/predicates#isDefaultTag)
-- [`isAggregateErrorTag`](https://github.com/moatorres/typetags/wiki/Predicates#isaggregateerrortag-%EF%B8%8F)
+- [`isAggregateErrorTag`](https://github.com/moatorres/typetags/wiki/Predicates#isaggregateerrortag)
 - [`isArgumentsTag`](https://github.com/typetags/wiki/isArgumentsTag)
 - [`isArrayTag`](https://github.com/typetags/wiki/isArrayTag)
 - [`isArrayBufferTag`](https://github.com/typetags/wiki/isArrayBufferTag)
