@@ -1,0 +1,153 @@
+### [`typetags`]()
+
+# API Reference
+
+### [`TypeTags`](https://github.com/moatorres/typetags/wiki/typetags)
+- **AggregateError** → `'[object Error]'`
+- **Arguments** → `'[object Arguments]'`
+- **Array** → `'[object Array]'`
+- **ArrayBuffer** → `'[object ArrayBuffer]'`
+- **AsyncFunction** → `'[object AsyncFunction]'`
+- **Atomics** → `'[object Atomics]'`
+- **BigInt** → `'[object BigInt]'`
+- **BigInt64Array** → `'[object BigInt64Array]'`
+- **BigUint64Array** → `'[object BigUint64Array]'`
+- **Boolean** → `'[object Boolean]'`
+- **DataView** → `'[object DataView]'`
+- **Date** → `'[object Date]'`
+- **Error** → `'[object Error]'`
+- **EvalError** → `'[object Error]'`
+- **FinalizationRegistry** → `'[object FinalizationRegistry]'`
+- **Float32Array** → `'[object Float32Array]'`
+- **Float64Array** → `'[object Float64Array]'`
+- **Function** → `'[object Function]'`
+- **Generator** → `'[object Generator]'`
+- **GeneratorFunction** → `'[object GeneratorFunction]'`
+- **GlobalThis** → `'[object Object]' || '[object Window]' || '[object Worker]'`
+- **Infinity** → `'Infinity' || '[object Number]'`
+- **Int8Array** → `'[object Int8Array]'`
+- **Int16Array** → `'[object Int16Array]'`
+- **Int32Array** → `'[object Int32Array]'`
+- **InternalError** → `'[object Error]' // non-standard`
+- **Intl** → `'[object Intl]'`
+- **Intl.Collator** → `'[object Intl.Collator]'`
+- **Intl.DateTimeFormat** → `'[object Intl.DateTimeFormat]'`
+- **Intl.ListFormat** → `'[object Intl.ListFormat]'`
+- **Intl.Locale** → `'[object Intl.Locale]'`
+- **Intl.NumberFormat** → `'[object Intl.NumberFormat]'`
+- **Intl.PluralRules** → `'[object Intl.PluralRules]'`
+- **Intl.RelativeTimeFormat** → `'[object Intl.RelativeTimeFormat]'`
+- **JSON** → `'[object JSON]'`
+- **Map** → `'[object Map]'`
+- **Math** → `'[object Math]'`
+- **NaN** → `'NaN' || '[object Number]'`
+- **Null** → `'[object Null]'`
+- **Number** → `'[object Number]'`
+- **Object** → `'[object Object]'`
+- **Process** → `'[object process]'`
+- **Promise** → `'[object Promise]'`
+- **RangeError** → `'[object Error]'`
+- **ReferenceError** → `'[object Error]'`
+- **RegExp** → `'[object RegExp]'`
+- **Set** → `'[object Set]'`
+- **SharedArrayBuffer** → `'[object SharedArrayBuffer]'`
+- **String** → `'[object String]'`
+- **Symbol** → `'[object Symbol]'`
+- **SyntaxError** → `'[object Error]'`
+- **TypeError** → `'[object Error]'`
+- **Uint8Array** → `'[object Uint8Array]'`
+- **Uint8ClampedArray** → `'[object Uint8ClampedArray]'`
+- **Uint16Array** → `'[object Uint16Array]'`
+- **Uint32Array** → `'[object Uint32Array]'`
+- **Undefined** → `'[object Undefined]'`
+- **URIError** → `'[object Error]'`
+- **WeakMap** → `'[object WeakMap]'`
+- **WeakRef** → `'[object WeakRef]'`
+- **WeakSet** → `'[object WeakSet]'`
+- **WebAssembly** → `'[object WebAssembly]'`
+- **WebAssembly.Module** → `'[object WebAssembly.Module]'`
+- **WebAssembly.Global** → `'[object WebAssembly.Global]'`
+- **WebAssembly.Instance** → `'[object WebAssembly.Instance]'`
+- **WebAssembly.Memory** → `'[object WebAssembly.Memory]'`
+- **WebAssembly.Table** → `'[object WebAssembly.Table]'`
+- **WebAssembly.CompileError** → `'[object Error]'`
+- **WebAssembly.LinkError** → `'[object Error]'`
+- **WebAssembly.RuntimeError** → `'[object Error]'`
+- **Window** → `'[object Window]'`
+- **Worker** → `'[object Worker]'`
+
+### Predicates
+- [`hasDefaultTag`](https://github.com/typetags/wiki/hasDefaultTag)
+- [`hasToStringMethod`](https://github.com/typetags/wiki/hasToStringMethod)
+- [`isDefaultTag`](https://github.com/typetags/wiki/isDefaultTag)
+- [`isAggregateErrorTag`](https://github.com/typetags/wiki/isAggregateErrorTag)
+- [`isArgumentsTag`](https://github.com/typetags/wiki/isArgumentsTag)
+- [`isArrayTag`](https://github.com/typetags/wiki/isArrayTag)
+- [`isArrayBufferTag`](https://github.com/typetags/wiki/isArrayBufferTag)
+- [`isAsyncFunctionTag`](https://github.com/typetags/wiki/isAsyncFunctionTag)
+- [`isAtomicsTag`](https://github.com/typetags/wiki/isAtomicsTag)
+- [`isBigIntTag`](https://github.com/typetags/wiki/isBigIntTag)
+- [`isBigInt64ArrayTag`](https://github.com/typetags/wiki/isBigInt64ArrayTag)
+- [`isBigUint64ArrayTag`](https://github.com/typetags/wiki/isBigUint64ArrayTag)
+- [`isBooleanTag`](https://github.com/typetags/wiki/isBooleanTag)
+- [`isDataViewTag`](https://github.com/typetags/wiki/isDataViewTag)
+- [`isDateTag`](https://github.com/typetags/wiki/isDateTag)
+- [`isErrorTag`](https://github.com/typetags/wiki/isErrorTag)
+- [`isEvalErrorTag`](https://github.com/typetags/wiki/isEvalErrorTag)
+- [`isFinalizationRegistryTag`](https://github.com/typetags/wiki/isFinalizationRegistryTag)
+- [`isFloat32ArrayTag`](https://github.com/typetags/wiki/isFloat32ArrayTag)
+- [`isFloat64ArrayTag`](https://github.com/typetags/wiki/isFloat64ArrayTag)
+- [`isFunctionTag`](https://github.com/typetags/wiki/isFunctionTag)
+- [`isGeneratorTag`](https://github.com/typetags/wiki/isGeneratorTag)
+- [`isGeneratorFunctionTag`](https://github.com/typetags/wiki/isGeneratorFunctionTag)
+- [`isGlobalThisTag`](https://github.com/typetags/wiki/isGlobalThisTag)
+- [`isInfinityTag`](https://github.com/typetags/wiki/isInfinityTag)
+- [`isInt8ArrayTag`](https://github.com/typetags/wiki/isInt8ArrayTag)
+- [`isInt16ArrayTag`](https://github.com/typetags/wiki/isInt16ArrayTag)
+- [`isInt32ArrayTag`](https://github.com/typetags/wiki/isInt32ArrayTag)
+- [`isIntlTag`](https://github.com/typetags/wiki/isIntlTag)
+- [`isIntlCollatorTag`](https://github.com/typetags/wiki/isIntlCollatorTag)
+- [`isIntlDateTimeFormatTag`](https://github.com/typetags/wiki/isIntlDateTimeFormatTag)
+- [`isIntlListFormatTag`](https://github.com/typetags/wiki/isIntlListFormatTag)
+- [`isIntlLocaleTag`](https://github.com/typetags/wiki/isIntlLocaleTag)
+- [`isIntlNumberFormatTag`](https://github.com/typetags/wiki/isIntlNumberFormatTag)
+- [`isIntlPluralRulesTag`](https://github.com/typetags/wiki/isIntlPluralRulesTag)
+- [`isIntlRelativeTimeFormatTag`](https://github.com/typetags/wiki/isIntlRelativeTimeFormatTag)
+- [`isJsonTag`](https://github.com/typetags/wiki/isJsonTag)
+- [`isMapTag`](https://github.com/typetags/wiki/isMapTag)
+- [`isMathTag`](https://github.com/typetags/wiki/isMathTag)
+- [`isNaNTag`](https://github.com/typetags/wiki/isNaNTag)
+- [`isNullTag`](https://github.com/typetags/wiki/isNullTag)
+- [`isNumberTag`](https://github.com/typetags/wiki/isNumberTag)
+- [`isObjectTag`](https://github.com/typetags/wiki/isObjectTag)
+- [`isProcessTag`](https://github.com/typetags/wiki/isProcessTag)
+- [`isPromiseTag`](https://github.com/typetags/wiki/isPromiseTag)
+- [`isRangeErrorTag`](https://github.com/typetags/wiki/isRangeErrorTag)
+- [`isReferenceErrorTag`](https://github.com/typetags/wiki/isReferenceErrorTag)
+- [`isRegExpTag`](https://github.com/typetags/wiki/isRegExpTag)
+- [`isSetTag`](https://github.com/typetags/wiki/isSetTag)
+- [`isSharedArrayBufferTag`](https://github.com/typetags/wiki/isSharedArrayBufferTag)
+- [`isStringTag`](https://github.com/typetags/wiki/isStringTag)
+- [`isSymbolTag`](https://github.com/typetags/wiki/isSymbolTag)
+- [`isSyntaxErrorTag`](https://github.com/typetags/wiki/isSyntaxErrorTag)
+- [`isTypeErrorTag`](https://github.com/typetags/wiki/isTypeErrorTag)
+- [`isUint8ArrayTag`](https://github.com/typetags/wiki/isUint8ArrayTag)
+- [`isUint8ClampedArrayTag`](https://github.com/typetags/wiki/isUint8ClampedArrayTag)
+- [`isUint16ArrayTag`](https://github.com/typetags/wiki/isUint16ArrayTag)
+- [`isUint32ArrayTag`](https://github.com/typetags/wiki/isUint32ArrayTag)
+- [`isUndefinedTag`](https://github.com/typetags/wiki/isUndefinedTag)
+- [`isURIErrorTag`](https://github.com/typetags/wiki/isURIErrorTag)
+- [`isWeakMapTag`](https://github.com/typetags/wiki/isWeakMapTag)
+- [`isWeakRefTag`](https://github.com/typetags/wiki/isWeakRefTag)
+- [`isWeakSetTag`](https://github.com/typetags/wiki/isWeakSetTag)
+- [`isWasmTag`](https://github.com/typetags/wiki/isWasmTag)
+- [`isWasmModuleTag`](https://github.com/typetags/wiki/isWasmModuleTag)
+- [`isWasmGlobalTag`](https://github.com/typetags/wiki/isWasmGlobalTag)
+- [`isWasmInstanceTag`](https://github.com/typetags/wiki/isWasmInstanceTag)
+- [`isWasmMemoryTag`](https://github.com/typetags/wiki/isWasmMemoryTag)
+- [`isWasmTableTag`](https://github.com/typetags/wiki/isWasmTableTag)
+- [`isWasmCompileErrorTag`](https://github.com/typetags/wiki/isWasmCompileErrorTag)
+- [`isWasmLinkErrorTag`](https://github.com/typetags/wiki/isWasmLinkErrorTag)
+- [`isWasmRuntimeErrorTag`](https://github.com/typetags/wiki/isWasmRuntimeErrorTag)
+- [`isWindowTag`](https://github.com/typetags/wiki/isWindowTag)
+- [`isWorkerTag`](https://github.com/typetags/wiki/isWorkerTag)
