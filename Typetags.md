@@ -1,3 +1,5 @@
+### [`typetags`]() Typetags
+
 - **AggregateError** → `'[object Error]'`
 - **Arguments** → `'[object Arguments]'`
 - **Array** → `'[object Array]'`
