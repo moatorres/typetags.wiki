@@ -84,7 +84,25 @@ console.log(getTag(arr)) // → '[object Array]'
 
 Check [this page](https://github.com/moatorres/typetags/wiki/predicates) for a reference list of all predicates
 
----
+## Bundles
+
+`esm`
+
+```js
+import { isDefaultTag } from 'typetags'
+```
+
+`cjs`
+
+```js
+const { isDefaultTag } = require('typetags')
+```
+
+`umd`
+
+```html
+<script src="dist/umd/typetags.min.js"></script>
+```
 
 ## Using `typetags` to detect object class
 
@@ -107,24 +125,4 @@ const { TypeTags, getTag } = require('typetags')
 function isArray (value) {
   return typeof value === 'object' && getTag(value) === TypeTags.Array
 }
-```
-
-### Bundles
-
-`esm`
-
-```js
-import { isDefaultTag } from 'typetags'
-```
-
-`cjs`
-
-```js
-const { isDefaultTag } = require('typetags')
-```
-
-`umd`
-
-```html
-<script src="dist/umd/typetags.min.js"></script>
 ```
