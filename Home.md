@@ -38,7 +38,7 @@ if (o.toString() !== TypeTags.Object) {
 
 ### [`Helper`](https://github.com/moatorres/typetags/wiki/helper)
 
-The `getTag` function can be used to retrieve an object's typetag. Behind the curtains, all it does is to call `Object.prototype.toString` over any value and return.
+The `getTag` function can be used to retrieve an object's typetag. Behind the curtains, all it does is to call `Object.prototype.toString` over any value and return the result.
 
 ```js
 const { getTag } = require('typetags')
