@@ -1,6 +1,20 @@
 ### [`typetags`]() Typetags
 
-The `TypeTags` object contains a list of strings, each representing an object type. Here's a list of all available tags.
+The `TypeTags` object contains a list of strings, each representing an object type. 
+
+Nested types should be accessed with brackets property accessors:
+
+```js
+const { TypeTags } = require('typetags')
+
+const WAMTag = TypeTags['WebAssembly.Module']
+
+console.log(WAMTag) // → '[object WebAssembly.Module]'
+```
+
+Since `typetags` comes with `d.ts` files, intellisense will allow you to scroll through all available types when on your IDE by typing `TypeTags.` 
+
+### Tags
 
 - **AggregateError** → `'[object Error]'`
 - **Arguments** → `'[object Arguments]'`
