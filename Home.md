@@ -31,7 +31,7 @@ import { TypeTags } from 'typetags'
 
 const o = { foo: 'bar' }
 
-if (o.toString() === TypeTags.Object) {
+if (o.toString() !== TypeTags.Object) {
   doSomething()
 }
 ```
