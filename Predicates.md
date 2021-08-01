@@ -1,6 +1,6 @@
 ### [`typetags`]() Predicates
 
-- [`isDefaultTag`](https://github.com/moatorres/typetags/wiki/Predicates#predicates#isDefaultTag-%EF%B8%8F)
+- [`isDefaultTag`](https://github.com/moatorres/typetags/wiki/Predicates#isDefaultTag-%EF%B8%8F)
 - [`isAggregateErrorTag`](https://github.com/moatorres/typetags/wiki/Predicates#isAggregateErrorTag-%EF%B8%8F)
 - [`isArgumentsTag`](https://github.com/moatorres/typetags/wiki/Predicates#isArgumentsTag-%EF%B8%8F)
 - [`isArrayTag`](https://github.com/moatorres/typetags/wiki/Predicates#isArrayTag-%EF%B8%8F)
@@ -74,6 +74,17 @@
 - [`isWorkerTag`](https://github.com/moatorres/typetags/wiki/Predicates#isWorkerTag-%EF%B8%8F)
 
 #### `String → Boolean`
+
+##### `isDefaultTag()` ⚡️
+
+- Checks if a string is a native default tag
+
+```js
+import { isDefaultTag } from 'typetags'
+
+console.log(isDefaultTag('[object Hey]')) // → false
+console.log(isDefaultTag('[object Function]')) // → true
+```
 
 ##### `isAggregateErrorTag()` ⚡️
 
