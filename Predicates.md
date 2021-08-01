@@ -1,10 +1,5 @@
-### [`typetags`]()
+# [`typetags`]() Predicates
 
-# API Reference
-
-### [`TypeTags`](https://github.com/moatorres/typetags/wiki/TypeTags)
-
-### Predicates
 - [`hasDefaultTag`](https://github.com/typetags/wiki/hasDefaultTag)
 - [`hasToStringMethod`](https://github.com/typetags/wiki/hasToStringMethod)
 - [`isDefaultTag`](https://github.com/typetags/wiki/isDefaultTag)
